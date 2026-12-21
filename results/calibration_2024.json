@@ -1,0 +1,166 @@
+{
+ "Kazakhstan": {
+  "inputs (ILO modelled, 2024)": {
+   "lfp_female": 63.0,
+   "lfp_male": 73.81,
+   "emp_share_female": 0.91,
+   "emp_share_male": 1.7,
+   "self_share_male": 23.06
+  },
+  "results": {
+   "theta=0.75": {
+    "p_f": 0.8536,
+    "eta": 4.431,
+    "A_s": 0.897,
+    "q": 0.465,
+    "calib_error_pp": 0.0,
+    "loss": 11.14,
+    "gain_lfp_only": 7.47,
+    "gain_ent_only": 4.29
+   },
+   "theta=0.79": {
+    "p_f": 0.8536,
+    "eta": 5.351,
+    "A_s": 0.889,
+    "q": 0.465,
+    "calib_error_pp": 0.0,
+    "loss": 10.49,
+    "gain_lfp_only": 7.54,
+    "gain_ent_only": 3.54
+   },
+   "theta=0.83": {
+    "p_f": 0.8536,
+    "eta": 6.751,
+    "A_s": 0.881,
+    "q": 0.465,
+    "calib_error_pp": 0.0,
+    "loss": 9.84,
+    "gain_lfp_only": 7.62,
+    "gain_ent_only": 2.8
+   }
+  }
+ },
+ "Kyrgyzstan": {
+  "inputs (ILO modelled, 2024)": {
+   "lfp_female": 44.13,
+   "lfp_male": 71.05,
+   "emp_share_female": 0.21,
+   "emp_share_male": 2.48,
+   "self_share_male": 29.03
+  },
+  "results": {
+   "theta=0.75": {
+    "p_f": 0.6211,
+    "eta": 4.561,
+    "A_s": 0.866,
+    "q": 0.915,
+    "calib_error_pp": 0.0,
+    "loss": 24.34,
+    "gain_lfp_only": 20.18,
+    "gain_ent_only": 7.14
+   },
+   "theta=0.79": {
+    "p_f": 0.6211,
+    "eta": 5.536,
+    "A_s": 0.86,
+    "q": 0.915,
+    "calib_error_pp": 0.0,
+    "loss": 23.42,
+    "gain_lfp_only": 20.74,
+    "gain_ent_only": 5.84
+   },
+   "theta=0.83": {
+    "p_f": 0.6211,
+    "eta": 7.04,
+    "A_s": 0.856,
+    "q": 0.915,
+    "calib_error_pp": 0.0,
+    "loss": 22.49,
+    "gain_lfp_only": 21.3,
+    "gain_ent_only": 4.57
+   }
+  }
+ },
+ "Tajikistan": {
+  "inputs (ILO modelled, 2024)": {
+   "lfp_female": 22.94,
+   "lfp_male": 56.66,
+   "emp_share_female": 2.45,
+   "emp_share_male": 3.93,
+   "self_share_male": 14.53
+  },
+  "results": {
+   "theta=0.75": {
+    "p_f": 0.4048,
+    "eta": 4.861,
+    "A_s": 0.724,
+    "q": 0.377,
+    "calib_error_pp": 0.0,
+    "loss": 31.12,
+    "gain_lfp_only": 40.16,
+    "gain_ent_only": 1.97
+   },
+   "theta=0.79": {
+    "p_f": 0.4048,
+    "eta": 6.019,
+    "A_s": 0.733,
+    "q": 0.377,
+    "calib_error_pp": 0.0,
+    "loss": 30.86,
+    "gain_lfp_only": 40.59,
+    "gain_ent_only": 1.59
+   },
+   "theta=0.83": {
+    "p_f": 0.4048,
+    "eta": 7.897,
+    "A_s": 0.746,
+    "q": 0.377,
+    "calib_error_pp": 0.0,
+    "loss": 30.6,
+    "gain_lfp_only": 41.01,
+    "gain_ent_only": 1.21
+   }
+  }
+ },
+ "Turkmenistan": {
+  "inputs (ILO modelled, 2024)": {
+   "lfp_female": 40.33,
+   "lfp_male": 48.84,
+   "emp_share_female": 2.33,
+   "emp_share_male": 5.84,
+   "self_share_male": 24.67
+  },
+  "results": {
+   "theta=0.75": {
+    "p_f": 0.8258,
+    "eta": 5.336,
+    "A_s": 0.719,
+    "q": 0.601,
+    "calib_error_pp": 0.0,
+    "loss": 12.58,
+    "gain_lfp_only": 8.97,
+    "gain_ent_only": 4.42
+   },
+   "theta=0.79": {
+    "p_f": 0.8258,
+    "eta": 6.748,
+    "A_s": 0.726,
+    "q": 0.601,
+    "calib_error_pp": 0.0,
+    "loss": 11.78,
+    "gain_lfp_only": 9.09,
+    "gain_ent_only": 3.48
+   },
+   "theta=0.83": {
+    "p_f": 0.8258,
+    "eta": 9.164,
+    "A_s": 0.736,
+    "q": 0.601,
+    "calib_error_pp": 0.0,
+    "loss": 10.98,
+    "gain_lfp_only": 9.21,
+    "gain_ent_only": 2.55
+   }
+  }
+ }
+}
