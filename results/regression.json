@@ -94,9 +94,146 @@
    "N": 1248,
    "countries": 160,
    "R2": 0.991
+  },
+  "(2q) + log GDP squared": {
+   "wbl": [
+    0.651,
+    0.096,
+    0.0
+   ],
+   "lnoil": [
+    0.223,
+    2.253,
+    0.921
+   ],
+   "lnremit": [
+    -4.164,
+    1.434,
+    0.004
+   ],
+   "lngdp": [
+    -69.061,
+    16.643,
+    0.0
+   ],
+   "lngdp2": [
+    3.39,
+    0.85,
+    0.0
+   ],
+   "fert": [
+    0.449,
+    1.863,
+    0.809
+   ],
+   "N": 1248,
+   "countries": 160,
+   "R2": 0.429,
+   "turning_point_gdppc": 26503
+  },
+  "(3q) + log GDP squared": {
+   "wbl": [
+    0.449,
+    0.103,
+    0.0
+   ],
+   "lnoil": [
+    1.382,
+    2.037,
+    0.497
+   ],
+   "lnremit": [
+    -2.581,
+    1.469,
+    0.079
+   ],
+   "lngdp": [
+    -62.57,
+    19.67,
+    0.001
+   ],
+   "lngdp2": [
+    3.074,
+    1.059,
+    0.004
+   ],
+   "fert": [
+    -2.574,
+    2.1,
+    0.22
+   ],
+   "N": 1248,
+   "countries": 160,
+   "R2": 0.663,
+   "turning_point_gdppc": 26316
+  },
+  "(4q) + log GDP squared": {
+   "wbl": [
+    0.02,
+    0.086,
+    0.818
+   ],
+   "lnremit": [
+    -0.193,
+    0.677,
+    0.776
+   ],
+   "lngdp": [
+    -10.673,
+    21.601,
+    0.621
+   ],
+   "lngdp2": [
+    0.765,
+    1.093,
+    0.484
+   ],
+   "fert": [
+    0.616,
+    1.318,
+    0.64
+   ],
+   "N": 1248,
+   "countries": 160,
+   "R2": 0.991,
+   "turning_point_gdppc": 1066
   }
  },
- "central_asia_mean_2016_2024": [
+ "central_asia_spec2_mean_2016_2024": [
+  {
+   "Country Code": "KAZ",
+   "ratio100": 85.1,
+   "pred": 69.9,
+   "gap": 15.1,
+   "wbl": 70.9,
+   "remit": 0.2
+  },
+  {
+   "Country Code": "KGZ",
+   "ratio100": 60.5,
+   "pred": 66.1,
+   "gap": -5.6,
+   "wbl": 76.9,
+   "remit": 29.1
+  },
+  {
+   "Country Code": "TJK",
+   "ratio100": 38.5,
+   "pred": 68.8,
+   "gap": -30.2,
+   "wbl": 78.4,
+   "remit": 32.5
+  },
+  {
+   "Country Code": "UZB",
+   "ratio100": 54.5,
+   "pred": 63.6,
+   "gap": -9.1,
+   "wbl": 69.4,
+   "remit": 10.2
+  }
+ ],
+ "central_asia_spec3_mean_2016_2024": [
   {
    "Country Code": "KAZ",
    "ratio100": 85.1,
