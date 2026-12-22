@@ -2,7 +2,7 @@
 
 Code and results for a working paper on the macroeconomic cost of gender gaps in the labour market in Central Asia, by [Aidana Toktarkhan](https://www.linkedin.com/in/aidana-toktarkhan-26578b389), [Invisible Barriers](https://www.instagram.com/invisible_barriers.ca).
 
-All results are preliminary.
+Working paper, December 2026.
 
 ## Main results
 
@@ -32,6 +32,7 @@ src/model.py         model equations and equilibrium
 src/calibrate.py     calibration for four countries, 2024, three values of θ
 src/timeseries.py    calibration for each year, 2016–2024
 src/vintage.py       losses for Tajikistan and Kyrgyzstan with earlier ILO data
+src/robustness.py    wider range of θ and prime-age (25–54) calibration, Table 4
 src/build_panel.py   builds the cross-country panel from WDI
 src/regression.py    seven regression specifications, the lagged index, the Central Asia comparison and the Tajikistan data check
 results/             outputs in JSON
@@ -47,11 +48,12 @@ cd src
 python calibrate.py
 python timeseries.py
 python vintage.py
+python robustness.py
 python build_panel.py
 python regression.py
 ```
 
-`regression.py` also runs without the raw WDI files: it then uses `data/panel_final.csv` and reproduces every regression table in the paper.
+`regression.py` also runs without the raw WDI files: it then uses `data/panel_final.csv` and reproduces Tables 5, 6, 7 and A2.
 
 ## References
 

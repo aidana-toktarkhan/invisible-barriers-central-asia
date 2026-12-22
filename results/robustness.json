@@ -1,0 +1,154 @@
+{
+ "wider_theta": {
+  "Kazakhstan": {
+   "theta=0.65": 12.73,
+   "theta=0.7": 11.94,
+   "theta=0.85": 9.52
+  },
+  "Kyrgyzstan": {
+   "theta=0.65": 26.61,
+   "theta=0.7": 25.48,
+   "theta=0.85": 22.01
+  },
+  "Tajikistan": {
+   "theta=0.65": 31.76,
+   "theta=0.7": 31.44,
+   "theta=0.85": 30.47
+  },
+  "Turkmenistan": {
+   "theta=0.65": 14.54,
+   "theta=0.7": 13.56,
+   "theta=0.85": 10.58
+  }
+ },
+ "prime_age_25_54": {
+  "Kazakhstan": {
+   "theta=0.75": {
+    "p_f": 0.9354,
+    "eta": 4.425,
+    "A_s": 0.898,
+    "q": 0.465,
+    "calib_error_pp": 0.0,
+    "loss": 7.45,
+    "gain_lfp_only": 3.16,
+    "gain_ent_only": 4.56
+   },
+   "theta=0.79": {
+    "p_f": 0.9354,
+    "eta": 5.342,
+    "A_s": 0.889,
+    "q": 0.465,
+    "calib_error_pp": 0.0,
+    "loss": 6.74,
+    "gain_lfp_only": 3.19,
+    "gain_ent_only": 3.76
+   },
+   "theta=0.83": {
+    "p_f": 0.9354,
+    "eta": 6.738,
+    "A_s": 0.882,
+    "q": 0.465,
+    "calib_error_pp": 0.0,
+    "loss": 6.02,
+    "gain_lfp_only": 3.22,
+    "gain_ent_only": 2.97
+   }
+  },
+  "Kyrgyzstan": {
+   "theta=0.75": {
+    "p_f": 0.6599,
+    "eta": 4.549,
+    "A_s": 0.867,
+    "q": 0.915,
+    "calib_error_pp": 0.0,
+    "loss": 22.82,
+    "gain_lfp_only": 17.7,
+    "gain_ent_only": 7.53
+   },
+   "theta=0.79": {
+    "p_f": 0.6599,
+    "eta": 5.519,
+    "A_s": 0.861,
+    "q": 0.915,
+    "calib_error_pp": 0.0,
+    "loss": 21.82,
+    "gain_lfp_only": 18.19,
+    "gain_ent_only": 6.17
+   },
+   "theta=0.83": {
+    "p_f": 0.6599,
+    "eta": 7.014,
+    "A_s": 0.857,
+    "q": 0.915,
+    "calib_error_pp": 0.0,
+    "loss": 20.82,
+    "gain_lfp_only": 18.68,
+    "gain_ent_only": 4.82
+   }
+  },
+  "Tajikistan": {
+   "theta=0.75": {
+    "p_f": 0.4297,
+    "eta": 4.856,
+    "A_s": 0.724,
+    "q": 0.377,
+    "calib_error_pp": 0.0,
+    "loss": 29.96,
+    "gain_lfp_only": 37.84,
+    "gain_ent_only": 2.06
+   },
+   "theta=0.79": {
+    "p_f": 0.4297,
+    "eta": 6.012,
+    "A_s": 0.733,
+    "q": 0.377,
+    "calib_error_pp": 0.0,
+    "loss": 29.69,
+    "gain_lfp_only": 38.23,
+    "gain_ent_only": 1.66
+   },
+   "theta=0.83": {
+    "p_f": 0.4297,
+    "eta": 7.883,
+    "A_s": 0.746,
+    "q": 0.377,
+    "calib_error_pp": 0.0,
+    "loss": 29.41,
+    "gain_lfp_only": 38.63,
+    "gain_ent_only": 1.27
+   }
+  },
+  "Turkmenistan": {
+   "theta=0.75": {
+    "p_f": 0.8019,
+    "eta": 5.346,
+    "A_s": 0.719,
+    "q": 0.601,
+    "calib_error_pp": 0.0,
+    "loss": 13.64,
+    "gain_lfp_only": 10.34,
+    "gain_ent_only": 4.32
+   },
+   "theta=0.79": {
+    "p_f": 0.8019,
+    "eta": 6.763,
+    "A_s": 0.725,
+    "q": 0.601,
+    "calib_error_pp": 0.0,
+    "loss": 12.87,
+    "gain_lfp_only": 10.47,
+    "gain_ent_only": 3.4
+   },
+   "theta=0.83": {
+    "p_f": 0.8019,
+    "eta": 9.192,
+    "A_s": 0.736,
+    "q": 0.601,
+    "calib_error_pp": 0.0,
+    "loss": 12.1,
+    "gain_lfp_only": 10.61,
+    "gain_ent_only": 2.49
+   }
+  }
+ }
+}
