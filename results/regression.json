@@ -199,7 +199,115 @@
    "turning_point_gdppc": 1066
   }
  },
- "central_asia_spec2_mean_2016_2024": [
+ "lagged_index": {
+  "(2) + economy, lag 2": {
+   "wbl": [
+    0.692,
+    0.103,
+    0.0
+   ],
+   "N": 1393,
+   "years": "2016-2024"
+  },
+  "(3) + regions, lag 2": {
+   "wbl": [
+    0.447,
+    0.113,
+    0.0
+   ],
+   "N": 1393,
+   "years": "2016-2024"
+  },
+  "(4) country FE, lag 2": {
+   "wbl": [
+    0.059,
+    0.073,
+    0.422
+   ],
+   "N": 1393,
+   "years": "2016-2024"
+  },
+  "(2) + economy, lag 3": {
+   "wbl": [
+    0.696,
+    0.101,
+    0.0
+   ],
+   "N": 1393,
+   "years": "2016-2024"
+  },
+  "(3) + regions, lag 3": {
+   "wbl": [
+    0.457,
+    0.112,
+    0.0
+   ],
+   "N": 1393,
+   "years": "2016-2024"
+  },
+  "(4) country FE, lag 3": {
+   "wbl": [
+    0.054,
+    0.051,
+    0.282
+   ],
+   "N": 1393,
+   "years": "2016-2024"
+  }
+ },
+ "index_2024_midpoint": {
+  "(2) + economy": {
+   "wbl": [
+    0.684,
+    0.106,
+    0.0
+   ],
+   "N": 1393
+  },
+  "(3) + regions": {
+   "wbl": [
+    0.427,
+    0.115,
+    0.0
+   ],
+   "N": 1393
+  },
+  "(4) country FE": {
+   "wbl": [
+    0.008,
+    0.078,
+    0.915
+   ],
+   "N": 1393
+  }
+ },
+ "tajikistan_earlier_data_spec2": [
+  {
+   "Country Code": "KAZ",
+   "ratio100": 85.1,
+   "pred": 69.9,
+   "gap": 15.2
+  },
+  {
+   "Country Code": "KGZ",
+   "ratio100": 60.5,
+   "pred": 66.9,
+   "gap": -6.4
+  },
+  {
+   "Country Code": "TJK",
+   "ratio100": 59.3,
+   "pred": 69.7,
+   "gap": -10.4
+  },
+  {
+   "Country Code": "UZB",
+   "ratio100": 54.5,
+   "pred": 64.0,
+   "gap": -9.6
+  }
+ ],
+ "central_asia_spec2_mean_2016_2023": [
   {
    "Country Code": "KAZ",
    "ratio100": 85.1,
@@ -233,7 +341,7 @@
    "remit": 10.2
   }
  ],
- "central_asia_spec3_mean_2016_2024": [
+ "central_asia_spec3_mean_2016_2023": [
   {
    "Country Code": "KAZ",
    "ratio100": 85.1,

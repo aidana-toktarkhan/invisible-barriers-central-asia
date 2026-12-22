@@ -1,0 +1,28 @@
+{
+ "Tajikistan": {
+  "loss_current_release": 30.86,
+  "earlier_data": {
+   "p_f": 0.5928,
+   "eta": 5.968,
+   "A_s": 0.734,
+   "q": 0.377,
+   "calib_error_pp": 0.0,
+   "loss": 22.01,
+   "gain_lfp_only": 24.59,
+   "gain_ent_only": 2.11
+  }
+ },
+ "Kyrgyzstan": {
+  "loss_current_release": 23.42,
+  "earlier_data": {
+   "p_f": 0.6743,
+   "eta": 5.514,
+   "A_s": 0.861,
+   "q": 0.915,
+   "calib_error_pp": 0.0,
+   "loss": 21.24,
+   "gain_lfp_only": 17.27,
+   "gain_ent_only": 6.29
+  }
+ }
+}
